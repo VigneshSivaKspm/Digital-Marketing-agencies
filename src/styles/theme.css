@@ -1,0 +1,61 @@
+:root {
+  /* Core Agency Colour System */
+  --color-campaign-red: #EF3F32;
+  --color-deep-vermilion: #C52B20;
+  --color-ink-black: #171717;
+  --color-soft-black: #232323;
+  --color-editorial-ivory: #F7F4ED;
+  --color-pure-white: #FFFFFF;
+  --color-paper-beige: #EAE4D8;
+  --color-charcoal-text: #242424;
+  --color-muted-graphite: #66645F;
+  --color-editorial-border: #D9D3C8;
+  --color-electric-cobalt: #2455E6;
+  --color-soft-peach: #FFE5DB;
+  --color-pale-blue: #E8EEFF;
+  --color-midnight-ink: #101010;
+
+  /* Mandatory Legendary One Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+
+  /* Layout & Spacing Tokens */
+  --max-site-width: 1536px;
+  --standard-content-width: 1320px;
+  --radius-btn: 6px;
+  --radius-panel: 10px;
+  --radius-mockup: 20px;
+}
+
+html,
+body {
+  background-color: var(--color-editorial-ivory);
+  color: var(--color-charcoal-text);
+  overflow-x: clip;
+}
+
+/* Skip to content accessibility link */
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background-color: var(--color-ink-black);
+  color: var(--color-editorial-ivory);
+  padding: 12px 20px;
+  font-weight: 600;
+  border-radius: 0 0 6px 0;
+}
+
+.skip-to-content:focus {
+  left: 16px;
+  top: 16px;
+  outline: 2px solid var(--color-campaign-red);
+  outline-offset: 2px;
+}

@@ -1,0 +1,49 @@
+/* Campaign poster art direction & Attention Frame motif */
+.attention-frame {
+  position: relative;
+}
+
+.attention-crop-mark {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+}
+
+.attention-crop-tl {
+  top: -6px;
+  left: -6px;
+  border-top: 1.5px solid var(--color-campaign-red);
+  border-left: 1.5px solid var(--color-campaign-red);
+}
+
+.attention-crop-tr {
+  top: -6px;
+  right: -6px;
+  border-top: 1.5px solid var(--color-campaign-red);
+  border-right: 1.5px solid var(--color-campaign-red);
+}
+
+.attention-crop-bl {
+  bottom: -6px;
+  left: -6px;
+  border-bottom: 1.5px solid var(--color-campaign-red);
+  border-left: 1.5px solid var(--color-campaign-red);
+}
+
+.attention-crop-br {
+  bottom: -6px;
+  right: -6px;
+  border-bottom: 1.5px solid var(--color-campaign-red);
+  border-right: 1.5px solid var(--color-campaign-red);
+}
+
+/* Subtle paper grain texture overlay for editorial depth without clutter */
+.editorial-poster-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(16, 16, 16, 0.86) 0%,
+    rgba(16, 16, 16, 0.34) 48%,
+    rgba(16, 16, 16, 0.12) 100%
+  );
+}

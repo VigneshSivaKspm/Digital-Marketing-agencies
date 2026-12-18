@@ -1,0 +1,75 @@
+import localLogoAsset from '../assets/brand/logo.png';
+
+export const BRAND_CONFIG = {
+  businessName: 'LEO Digital',
+  tagline: 'Make Attention Count.',
+  philosophy:
+    'Attention alone is not enough. Meaningful marketing connects the right message, the right audience, the right creative and the right business objective.',
+  industry: 'Digital Marketing, Advertising and Creative Media',
+  category: 'Full-Service Digital Marketing Agency',
+  logo: {
+    officialUrl: 'https://www.legendaryone.in/logo.png',
+    localSrc: localLogoAsset,
+    publicSrc: '/images/logo.png',
+    alt: 'LEO Digital official emblem',
+  },
+  isDemonstration: true,
+  demoNotices: {
+    general:
+      'LEO Digital is a fictional demonstration website. Campaigns, packages, prices, business statistics, client testimonials, team profiles and marketing performance data are illustrative.',
+    heroArtworks: 'Illustrative creative campaign concepts.',
+    portfolio: 'Fictional creative projects — produced for portfolio demonstration.',
+    performance: 'Fictional campaign dataset — not an actual campaign result or performance forecast.',
+    seo: 'Fictional search ranking scenario — not a verified result or ranking guarantee.',
+    analytics: 'Static marketing report demonstration — no live advertising or analytics accounts are connected.',
+    caseStudies: 'Fictional strategic case studies. Deliverables, campaign data and results are illustrative.',
+    packages:
+      'Illustrative agency packages and prices for demonstration purposes. Actual deliverables and terms depend on the agency\'s verified service agreement.',
+    statistics: 'Fictional agency statistics — created for demonstration purposes.',
+    team: 'Fictional demonstration team profiles.',
+    testimonials: 'Fictional demonstration testimonials — not verified customer reviews.',
+    contact: 'This is a demonstration website. Marketing enquiries are not collected or submitted.',
+  },
+  navigation: [
+    { label: 'Work', href: '#work' },
+    { label: 'Services', href: '#services' },
+    { label: 'Strategy', href: '#strategy' },
+    { label: 'Industries', href: '#industries' },
+    { label: 'About', href: '#about' },
+  ],
+  contact: {
+    address: 'Creative Business Centre, Your City, Tamil Nadu, India',
+    phone: '+91 XXXXX XXXXX',
+    email: 'hello@example.com',
+    hoursWeekday: 'Monday–Saturday, 9 AM–6 PM',
+    hoursSunday: 'Sunday: Closed — demonstration only',
+    socialPlaceholders: [
+      { label: 'Instagram (Demo)', handle: '@leodigital.demo' },
+      { label: 'LinkedIn (Demo)', handle: '/company/leo-digital-demo' },
+      { label: 'YouTube (Demo)', handle: '@leodigital.studio' },
+      { label: 'Facebook (Demo)', handle: '/leodigital.demo' },
+    ],
+  },
+  colors: {
+    campaignRed: '#EF3F32',
+    deepVermilion: '#C52B20',
+    inkBlack: '#171717',
+    softBlack: '#232323',
+    editorialIvory: '#F7F4ED',
+    pureWhite: '#FFFFFF',
+    paperBeige: '#EAE4D8',
+    charcoalText: '#242424',
+    mutedGraphite: '#66645F',
+    editorialBorder: '#D9D3C8',
+    electricCobalt: '#2455E6',
+    softPeach: '#FFE5DB',
+    paleBlue: '#E8EEFF',
+    midnightInk: '#101010',
+  },
+  developerAttribution: {
+    prefix: 'Crafted By',
+    brand: 'Legendary One',
+    url: 'https://www.legendaryone.in/',
+    gradient: 'linear-gradient(90deg, #0066E6 0%, #22C8F4 28%, #65D6B1 55%, #91D66A 78%, #C9EE48 100%)',
+  },
+};

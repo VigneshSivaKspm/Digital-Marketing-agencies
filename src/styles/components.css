@@ -1,0 +1,58 @@
+/* Reusable layout containers & attribution styles */
+.agency-container {
+  width: 100%;
+  max-width: var(--max-site-width);
+  margin-inline: auto;
+  padding-inline: 18px;
+}
+
+@media (min-width: 640px) {
+  .agency-container {
+    padding-inline: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .agency-container {
+    padding-inline: 48px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .agency-container {
+    padding-inline: 72px;
+  }
+}
+
+.agency-section-pad {
+  padding-block: 64px;
+}
+
+@media (min-width: 1024px) {
+  .agency-section-pad {
+    padding-block: 112px;
+  }
+}
+
+/* Mandatory Legendary One Attribution Gradient Text */
+.legendary-one-brand {
+  color: #65D6B1; /* Accessible solid fallback */
+  background: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  display: inline;
+  transition: opacity 200ms ease, filter 200ms ease;
+}
+
+.legendary-one-link:hover .legendary-one-brand,
+.legendary-one-link:focus-visible .legendary-one-brand {
+  filter: brightness(1.12);
+}
+
+.legendary-one-link:focus-visible {
+  outline: 2px solid #22C8F4;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
